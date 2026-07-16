@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "name": "list-row-time-metric",
+      "status": "generate",
+      "useFor": "timelines, milestones, dated metrics, and numeric performance summaries",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["time", "icon"]
+    },
+    {
+      "name": "list-column-simple-text-list",
+      "status": "generate",
+      "useFor": "explanations, summaries, causes, steps, recommendations, and risks",
+      "requiredItemFields": ["label", "desc"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-bar-plain-text",
+      "status": "generate",
+      "useFor": "单组分类数值对比",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-column-simple",
+      "status": "generate",
+      "useFor": "单组分类数值对比",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-line-plain-text",
+      "status": "generate",
+      "useFor": "按顺序展示趋势变化",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-pie-compact-card",
+      "status": "generate",
+      "useFor": "比例构成",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-pie-donut-pill-badge",
+      "status": "generate",
+      "useFor": "环形比例构成",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-pie-donut-plain-text",
+      "status": "generate",
+      "useFor": "环形比例构成",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-pie-plain-text",
+      "status": "generate",
+      "useFor": "比例构成",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "chart-wordcloud",
+      "status": "generate",
+      "useFor": "词频或主题权重展示",
+      "requiredItemFields": ["label", "value"],
+      "optionalItemFields": ["icon"]
+    },
+    {
+      "name": "compare-binary-horizontal-badge-card-arrow",
+      "status": "generate",
+      "useFor": "双方方案或前后对比",
+      "requiredItemFields": ["label", "children"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-binary-horizontal-simple-fold",
+      "status": "generate",
+      "useFor": "双方方案或前后对比",
+      "requiredItemFields": ["label", "children"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-binary-horizontal-underline-text-vs",
+      "status": "generate",
+      "useFor": "双方方案或前后对比",
+      "requiredItemFields": ["label", "children"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-hierarchy-left-right-circle-node-pill-badge",
+      "status": "generate",
+      "useFor": "左右双方层级对比",
+      "requiredItemFields": ["label", "children"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-quadrant-quarter-circular",
+      "status": "generate",
+      "useFor": "四象限分析",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-quadrant-quarter-simple-card",
+      "status": "generate",
+      "useFor": "四象限分析",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "compare-swot",
+      "status": "generate",
+      "useFor": "优势劣势机会威胁分析",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-mindmap-branch-gradient-capsule-item",
+      "status": "generate",
+      "useFor": "分支型思维导图",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-mindmap-level-gradient-compact-card",
+      "status": "generate",
+      "useFor": "层级型思维导图",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-structure",
+      "status": "generate",
+      "useFor": "通用层级结构",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-tree-curved-line-rounded-rect-node",
+      "status": "generate",
+      "useFor": "树状组织结构",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-tree-tech-style-badge-card",
+      "status": "generate",
+      "useFor": "科技风树状结构",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "hierarchy-tree-tech-style-capsule-item",
+      "status": "generate",
+      "useFor": "科技风树状结构",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "value", "desc", "icon"]
+    },
+    {
+      "name": "list-column-done-list",
+      "status": "generate",
+      "useFor": "完成清单或任务列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-column-simple-vertical-arrow",
+      "status": "generate",
+      "useFor": "纵向步骤或要点列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-column-vertical-icon-arrow",
+      "status": "generate",
+      "useFor": "带图标的纵向要点列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-grid-badge-card",
+      "status": "generate",
+      "useFor": "卡片式功能或要点网格",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-grid-candy-card-lite",
+      "status": "generate",
+      "useFor": "轻量卡片式要点网格",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-grid-ribbon-card",
+      "status": "generate",
+      "useFor": "强调标签的卡片网格",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-row-horizontal-icon-arrow",
+      "status": "generate",
+      "useFor": "横向流程或要点列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-sector-plain-text",
+      "status": "generate",
+      "useFor": "扇区式分类列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-waterfall-badge-card",
+      "status": "generate",
+      "useFor": "瀑布式阶段或事项列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-waterfall-compact-card",
+      "status": "generate",
+      "useFor": "紧凑瀑布式事项列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-zigzag-down-compact-card",
+      "status": "generate",
+      "useFor": "下降折线路径列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-zigzag-down-simple",
+      "status": "generate",
+      "useFor": "下降折线路径列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-zigzag-up-compact-card",
+      "status": "generate",
+      "useFor": "上升折线路径列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "list-zigzag-up-simple",
+      "status": "generate",
+      "useFor": "上升折线路径列表",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "relation-dagre-flow-tb-animated-badge-card",
+      "status": "generate",
+      "useFor": "自上而下的动态关系流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["id", "value", "desc", "icon"]
+    },
+    {
+      "name": "relation-dagre-flow-tb-animated-simple-circle-node",
+      "status": "generate",
+      "useFor": "自上而下的动态关系流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["id", "value", "desc", "icon"]
+    },
+    {
+      "name": "relation-dagre-flow-tb-badge-card",
+      "status": "generate",
+      "useFor": "自上而下的关系流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["id", "value", "desc", "icon"]
+    },
+    {
+      "name": "relation-dagre-flow-tb-simple-circle-node",
+      "status": "generate",
+      "useFor": "自上而下的关系流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["id", "value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-ascending-stairs-3d-underline-text",
+      "status": "generate",
+      "useFor": "阶梯式阶段推进",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-ascending-steps",
+      "status": "generate",
+      "useFor": "顺序步骤推进",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-circular-simple",
+      "status": "generate",
+      "useFor": "循环流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-color-snake-steps-horizontal-icon-line",
+      "status": "generate",
+      "useFor": "横向蛇形步骤流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-cylinders-3d-simple",
+      "status": "generate",
+      "useFor": "立体阶段流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-filter-mesh-simple",
+      "status": "generate",
+      "useFor": "筛选漏斗或阶段收敛",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-funnel-simple",
+      "status": "generate",
+      "useFor": "漏斗式阶段流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-horizontal-zigzag-underline-text",
+      "status": "generate",
+      "useFor": "横向折线步骤",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-mountain-underline-text",
+      "status": "generate",
+      "useFor": "山形阶段演进",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-pyramid-simple",
+      "status": "generate",
+      "useFor": "金字塔式层级步骤",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-roadmap-vertical-plain-text",
+      "status": "generate",
+      "useFor": "纵向路线图",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-roadmap-vertical-simple",
+      "status": "generate",
+      "useFor": "纵向路线图",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-snake-steps-compact-card",
+      "status": "generate",
+      "useFor": "蛇形步骤流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-snake-steps-simple",
+      "status": "generate",
+      "useFor": "蛇形步骤流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-snake-steps-underline-text",
+      "status": "generate",
+      "useFor": "蛇形步骤流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-stairs-front-compact-card",
+      "status": "generate",
+      "useFor": "前向阶梯步骤",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-stairs-front-pill-badge",
+      "status": "generate",
+      "useFor": "前向阶梯步骤",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-timeline-rounded-rect-node",
+      "status": "generate",
+      "useFor": "时间线或里程碑",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon", "time"]
+    },
+    {
+      "name": "sequence-timeline-simple",
+      "status": "generate",
+      "useFor": "时间线或里程碑",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon", "time"]
+    },
+    {
+      "name": "sequence-zigzag-pucks-3d-simple",
+      "status": "generate",
+      "useFor": "立体折线步骤",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-zigzag-steps-underline-text",
+      "status": "generate",
+      "useFor": "折线步骤流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-interaction-default-badge-card",
+      "status": "generate",
+      "useFor": "多角色交互流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "id", "step", "value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-interaction-default-animated-badge-card",
+      "status": "generate",
+      "useFor": "多角色动态交互流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "id", "step", "value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-interaction-default-compact-card",
+      "status": "generate",
+      "useFor": "多角色交互流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "id", "step", "value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-interaction-default-capsule-item",
+      "status": "generate",
+      "useFor": "多角色交互流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "id", "step", "value", "desc", "icon"]
+    },
+    {
+      "name": "sequence-interaction-default-rounded-rect-node",
+      "status": "generate",
+      "useFor": "多角色交互流程",
+      "requiredItemFields": ["label"],
+      "optionalItemFields": ["children", "id", "step", "value", "desc", "icon"]
+    },
+    { "name": "list-row-divided", "status": "render-only" },
+    { "name": "list-column-adaptive-text-list", "status": "render-only" },
+    { "name": "chart-bar-icon-title-bottom-desc", "status": "render-only" },
+    { "name": "sequence-timeline-time", "status": "render-only" },
+    { "name": "sequence-timeline-time-adaptive", "status": "render-only" },
+    { "name": "table-two-column-highlight-value", "status": "render-only" },
+    { "name": "table-overview", "status": "render-only" },
+    { "name": "relation-equation-addition", "status": "render-only" },
+    { "name": "list-row-data-insight", "status": "render-only" },
+    { "name": "compare-card-vs", "status": "render-only" }
+  ]
+}
